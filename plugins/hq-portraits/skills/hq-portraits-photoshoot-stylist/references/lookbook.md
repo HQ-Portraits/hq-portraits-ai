@@ -41,4 +41,4 @@ Give the same seven sections as clean text with headings, so the person can save
 
 ## After the lookbook
 
-Offer the booking link once if they have not booked. Offer to make a calendar reminder for the preparation steps if you can access their calendar and they agree.
+Offer once to share it with the studio for the studio gift (see SKILL.md, "Share it for the studio gift"). Offer the booking link once if they have not booked. Offer to make a calendar reminder for the preparation steps if you can access their calendar and they agree.

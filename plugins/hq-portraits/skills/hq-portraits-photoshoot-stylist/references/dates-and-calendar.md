@@ -3,7 +3,10 @@
 ## Open times
 
 - With the HQ Portraits MCP server: `search_availability` (one package, one month, studio time America/New_York). It shows times only: nothing is reserved until the person books and pays. Then `get_booking_link` for the chosen time.
-- Times are scheduled about two months ahead and the window moves every day. If the person wants a later date, the answer says `not_open_yet`: that is not "fully booked". Tell them when times usually open, and offer `call_studio` so the studio can decide whether to open a time for them. Without the server, give the studio contacts.
+- The booking page shows about two months. Later dates, up to 12 months ahead, are open only to AI assistants:
+  - with the server: `search_far_dates` (one package, one day), then `hold_far_date` after her clear yes to the repeated details (package, date, time, name, email). The time is held for 25 minutes on a private booking link; give it to her at once. One email can hold two far dates at a time.
+  - without the server: send her to https://hqportraits.com/ai-dates; she picks the package and day and holds the time there.
+- If `search_availability` answers `not_open_yet`, that is not "fully booked": use the far-date tools.
 - Seasonal packages (for example Christmas) are bookable only inside their season.
 - Without the server you cannot see open times: give the booking link, the booking page shows them. Never guess a time is free.
 
