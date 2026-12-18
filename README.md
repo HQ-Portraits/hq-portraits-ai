@@ -4,7 +4,7 @@ Your personal self-portrait creative director for [HQ Portraits](https://hqportr
 
 You always book and pay on hqportraits.com. Your chat, your photos and your calendar stay in your AI app.
 
-Version 1.0.202612181301, studio facts as of 2026-12-18.
+Version 1.0.202612181310, studio facts as of 2026-12-18.
 
 ## Pick the easiest way for your app
 

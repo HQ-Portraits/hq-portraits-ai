@@ -8,7 +8,7 @@
     "url": "https://github.com/HQ-Portraits/hq-portraits-ai",
     "source": "github"
   },
-  "version": "1.0.202612181301",
+  "version": "1.0.202612181310",
   "remotes": [
     {
       "type": "streamable-http",
