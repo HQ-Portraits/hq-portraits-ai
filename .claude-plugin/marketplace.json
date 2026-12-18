@@ -1,0 +1,16 @@
+{
+  "name": "hq-portraits",
+  "description": "The HQ Portraits AI Photoshoot Stylist: a Skill and the studio MCP server for planning and booking a photoshoot in Charlotte, NC.",
+  "owner": {
+    "name": "HQ Portraits",
+    "email": "hi@hqportraits.com"
+  },
+  "plugins": [
+    {
+      "name": "hq-portraits",
+      "source": "./plugins/hq-portraits",
+      "description": "Your personal AI photoshoot stylist for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.",
+      "version": "1.0.20261218"
+    }
+  ]
+}

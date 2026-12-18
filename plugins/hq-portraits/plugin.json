@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hq-portraits",
+  "version": "1.0.20261218",
+  "description": "Your personal AI photoshoot stylist for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.",
+  "author": {
+    "name": "HQ Portraits",
+    "email": "hi@hqportraits.com",
+    "url": "https://hqportraits.com"
+  },
+  "homepage": "https://hqportraits.com/ai",
+  "repository": "https://github.com/HQ-Portraits/hq-portraits-ai",
+  "license": "MIT",
+  "keywords": [
+    "photoshoot",
+    "stylist",
+    "self-portrait",
+    "photo studio",
+    "charlotte",
+    "booking",
+    "birthday photoshoot",
+    "headshots"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "HQ Portraits AI Photoshoot Stylist",
+        "shortDescription": "Plan, style and book your HQ Portraits photoshoot.",
+        "longDescription": "Your personal AI photoshoot stylist for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking. Sees live open times and prices, makes booking links and gift card links. You always book and pay on hqportraits.com.",
+        "developerName": "HQ Portraits",
+        "category": "Lifestyle",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://hqportraits.com",
+        "privacyPolicyURL": "https://hqportraits.com/privacy#ai-assistants",
+        "termsOfServiceURL": "https://hqportraits.com/terms",
+        "defaultPrompt": [
+          "Help me plan a birthday photoshoot at HQ Portraits.",
+          "I need a LinkedIn headshot this week. What should I book?",
+          "I want to give my mom a photoshoot as a gift."
+        ],
+        "brandColor": "#111111",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

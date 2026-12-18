@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hq-portraits": {
+      "type": "http",
+      "url": "https://hqportraits.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "hq-portraits",
+  "displayName": "HQ Portraits AI Photoshoot Stylist",
+  "version": "1.0.20261218",
+  "description": "Your personal AI photoshoot stylist for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.",
+  "author": {
+    "name": "HQ Portraits",
+    "email": "hi@hqportraits.com",
+    "url": "https://hqportraits.com"
+  },
+  "homepage": "https://hqportraits.com/ai",
+  "repository": "https://github.com/HQ-Portraits/hq-portraits-ai",
+  "license": "MIT",
+  "keywords": [
+    "photoshoot",
+    "stylist",
+    "self-portrait",
+    "photo studio",
+    "charlotte",
+    "booking",
+    "birthday photoshoot",
+    "headshots"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://hqportraits.com/ai",
+  "supportUrl": "https://hqportraits.com/contact",
+  "privacyPolicyUrl": "https://hqportraits.com/privacy#ai-assistants",
+  "termsOfServiceUrl": "https://hqportraits.com/terms"
+}
