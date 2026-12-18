@@ -1,6 +1,6 @@
-# HQ Portraits AI Photoshoot Stylist
+# HQ Portraits Self-Portrait Creative Director
 
-Your personal AI photoshoot stylist for [HQ Portraits](https://hqportraits.com), a self-portrait studio in Charlotte, NC. Already use ChatGPT, Claude, Gemini, Grok, Perplexity or Mistral? Add the stylist, and it plans your outfits, backdrop colors, poses and the whole session with you, then gives you the booking link.
+Your personal self-portrait creative director for [HQ Portraits](https://hqportraits.com), a self-portrait studio in Charlotte, NC. Already use ChatGPT, Claude, Gemini, Grok, Perplexity or Mistral? Add the creative director, and it plans your outfits, backdrop colors, poses and the whole session with you, then gives you the booking link.
 
 You always book and pay on hqportraits.com. Your chat, your photos and your calendar stay in your AI app.
 
@@ -10,7 +10,7 @@ Version 1.0.20261218, studio facts as of 2026-12-18.
 
 | Your app | Easiest | Also works |
 | --- | --- | --- |
-| Any chat, free plans too | [Copy the stylist prompt](https://hqportraits.com/ai) | |
+| Any chat, free plans too | [Copy the creative director prompt](https://hqportraits.com/ai) | |
 | Claude | Add the Skill (ZIP below) | Connect the MCP server |
 | ChatGPT | Copy the prompt | Connect the MCP server (paid plans) |
 | Gemini | Add the Skill | Connect the MCP server |
@@ -20,9 +20,9 @@ Version 1.0.20261218, studio facts as of 2026-12-18.
 
 ## The Skill
 
-Download: [`dist/hq-portraits-photoshoot-stylist.zip`](dist/hq-portraits-photoshoot-stylist.zip). Upload the ZIP (or the `SKILL.md` inside it) in your app's Skills settings.
+Download: [`dist/hq-portraits-creative-director.zip`](dist/hq-portraits-creative-director.zip). Upload the ZIP (or the `SKILL.md` inside it) in your app's Skills settings.
 
-The Skill is the stylist's method: how it asks, styles and plans, the lookbook PDF, gift cards, dates and your calendar. It carries a dated copy of the studio guide and the Terms; when the MCP server is connected, it uses live prices and open times instead.
+The Skill is the creative director's method: how it asks, styles and plans, the lookbook PDF, gift cards, dates and your calendar. It carries a dated copy of the studio guide and the Terms; when the MCP server is connected, it uses live prices and open times instead.
 
 ## The MCP server
 

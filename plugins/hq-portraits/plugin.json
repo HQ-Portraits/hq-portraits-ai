@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hq-portraits",
   "version": "1.0.20261218",
-  "description": "Your personal AI photoshoot stylist for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.",
+  "description": "Your personal self-portrait creative director for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.",
   "author": {
     "name": "HQ Portraits",
     "email": "hi@hqportraits.com",
@@ -13,6 +13,7 @@
   "license": "MIT",
   "keywords": [
     "photoshoot",
+    "creative director",
     "stylist",
     "self-portrait",
     "photo studio",
@@ -24,9 +25,9 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "HQ Portraits AI Photoshoot Stylist",
+        "displayName": "HQ Portraits Self-Portrait Creative Director",
         "shortDescription": "Plan, style and book your HQ Portraits photoshoot.",
-        "longDescription": "Your personal AI photoshoot stylist for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking. Sees live open times and prices, makes booking links and gift card links. You always book and pay on hqportraits.com.",
+        "longDescription": "Your personal self-portrait creative director for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking. Sees live open times and prices, makes booking links and gift card links. You always book and pay on hqportraits.com.",
         "developerName": "HQ Portraits",
         "category": "Lifestyle",
         "capabilities": [

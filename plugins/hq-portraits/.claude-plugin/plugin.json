@@ -1,8 +1,8 @@
 {
   "name": "hq-portraits",
-  "displayName": "HQ Portraits AI Photoshoot Stylist",
+  "displayName": "HQ Portraits Self-Portrait Creative Director",
   "version": "1.0.20261218",
-  "description": "Your personal AI photoshoot stylist for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.",
+  "description": "Your personal self-portrait creative director for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.",
   "author": {
     "name": "HQ Portraits",
     "email": "hi@hqportraits.com",
@@ -13,6 +13,7 @@
   "license": "MIT",
   "keywords": [
     "photoshoot",
+    "creative director",
     "stylist",
     "self-portrait",
     "photo studio",

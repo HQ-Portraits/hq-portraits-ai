@@ -1,6 +1,6 @@
-# HQ Portraits AI Photoshoot Stylist
+# HQ Portraits Self-Portrait Creative Director
 
-Your personal AI photoshoot stylist for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.
+Your personal self-portrait creative director for HQ Portraits, a self-portrait studio in Charlotte, NC: outfits, backdrop colors, poses, a session plan and booking.
 
 What it does: asks what the photos are for and who is coming, reads your inspiration and your closet, picks the package and the backdrop color, plans outfits, props and poses, makes a lookbook PDF of the session plan, helps with gift cards, and gives you the booking link. With the bundled MCP server it sees live open times and current prices.
 

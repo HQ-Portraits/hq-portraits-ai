@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Checks the public AI Photoshoot Stylist package on every push and pull request (no dependencies, Node 20+).
+// Checks the public Self-Portrait Creative Director package on every push and pull request (no dependencies, Node 20+).
 // The package is built from the studio's private repository by scripts/build-ai-distribution.mjs.
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
